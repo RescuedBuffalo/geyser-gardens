@@ -1,0 +1,96 @@
+{
+  "asset": "Tile_QuietViewingShelter",
+  "seed": 30203,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\Processed\\BlenderProduction\\Tile_QuietViewingShelter.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\BlenderSource\\Tile_QuietViewingShelter.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 273,
+    "triangle_count": 378,
+    "polygon_count": 269,
+    "material_count": 7,
+    "materials": [
+      "GG_Tile_Grass",
+      "GG_Tile_GrassLight",
+      "GG_Tile_Path",
+      "GG_Tile_Roof",
+      "GG_Tile_Sage",
+      "GG_Tile_Wood",
+      "GG_Tile_WoodLight"
+    ],
+    "bounds_min": [
+      -4.954379081726074,
+      -4.963895320892334,
+      1.1920928955078125e-07
+    ],
+    "bounds_max": [
+      4.992305278778076,
+      4.963895797729492,
+      3.476294994354248
+    ],
+    "size": [
+      9.946683883666992,
+      9.927791595458984,
+      3.476294994354248
+    ],
+    "objects": [
+      {
+        "name": "Tile_QuietViewingShelter_Mesh",
+        "vertices": 273,
+        "polygons": 269,
+        "material_slots": 7
+      }
+    ]
+  },
+  "source_modular_mesh_count": 7,
+  "export_mesh_count": 1,
+  "recipe": {
+    "land_story": "A low, open-sided viewing shelter embedded in meadow vegetation.",
+    "features": [
+      "four-post shelter",
+      "low dark roof",
+      "bench and rail",
+      "stepping path",
+      "native meadow edge"
+    ],
+    "tile_contract": {
+      "unity_hex_radius_metres": 8.5,
+      "maximum_dressing_radius_metres": 7.45,
+      "measured_dressing_radius_metres": 7.0401,
+      "terrain_slab_included": false,
+      "grounded": true
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -4.992305,
+        -4.963895,
+        0.0
+      ],
+      "bounds_max": [
+        4.992305,
+        4.963896,
+        3.476295
+      ],
+      "size": [
+        9.984611,
+        9.927792,
+        3.476295
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_QuietViewingShelter\\Tile_QuietViewingShelter_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_Tile_QuietViewingShelter"
+  }
+}

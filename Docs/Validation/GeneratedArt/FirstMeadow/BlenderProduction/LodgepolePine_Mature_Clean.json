@@ -1,0 +1,337 @@
+{
+  "asset": "LodgepolePine_Mature_Clean",
+  "seed": 27111,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\LodgepolePine_Mature_Clean.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\LodgepolePine_Mature_Clean.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 31853,
+    "triangle_count": 10804,
+    "polygon_count": 10804,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_2881f37f-0261-489d-9d72-6d4f4aa16a1d"
+    ],
+    "bounds_min": [
+      -1.816125750541687,
+      -1.9376219511032104,
+      0.0
+    ],
+    "bounds_max": [
+      1.816125750541687,
+      1.9376219511032104,
+      8.0
+    ],
+    "size": [
+      3.632251501083374,
+      3.875243902206421,
+      8.0
+    ],
+    "objects": [
+      {
+        "name": "LodgepolePine_Mature_Clean_Mesh",
+        "vertices": 31853,
+        "polygons": 10804,
+        "material_slots": 1
+      }
+    ]
+  },
+  "source_modular_mesh_count": 1,
+  "export_mesh_count": 1,
+  "recipe": {
+    "reference_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\LodgepolePine_Mature_Normalized.glb",
+    "cleanup": {
+      "mesh_reports": [
+        {
+          "removed": [
+            {
+              "faces": 27,
+              "vertices": 77,
+              "extent": 0.010518,
+              "center": [
+                0.135742,
+                0.0,
+                -0.311523
+              ]
+            }
+          ],
+          "guarded": null,
+          "smallest_components": [
+            {
+              "faces": 27,
+              "vertices": 77,
+              "extent": 0.010518,
+              "center": [
+                0.135742,
+                0.0,
+                -0.311523
+              ]
+            },
+            {
+              "faces": 80,
+              "vertices": 236,
+              "extent": 0.053879,
+              "center": [
+                -0.042969,
+                0.094727,
+                -0.227539
+              ]
+            },
+            {
+              "faces": 186,
+              "vertices": 544,
+              "extent": 0.057509,
+              "center": [
+                -0.015625,
+                0.037109,
+                0.101562
+              ]
+            },
+            {
+              "faces": 214,
+              "vertices": 611,
+              "extent": 0.057873,
+              "center": [
+                0.036133,
+                0.044922,
+                0.009766
+              ]
+            },
+            {
+              "faces": 171,
+              "vertices": 497,
+              "extent": 0.060578,
+              "center": [
+                -0.005859,
+                0.045898,
+                -0.255859
+              ]
+            },
+            {
+              "faces": 215,
+              "vertices": 641,
+              "extent": 0.062652,
+              "center": [
+                -0.047852,
+                -0.042969,
+                -0.045898
+              ]
+            },
+            {
+              "faces": 150,
+              "vertices": 450,
+              "extent": 0.070041,
+              "center": [
+                -0.022461,
+                0.025391,
+                0.240234
+              ]
+            },
+            {
+              "faces": 162,
+              "vertices": 424,
+              "extent": 0.080695,
+              "center": [
+                -0.005859,
+                -0.027344,
+                0.230469
+              ]
+            },
+            {
+              "faces": 193,
+              "vertices": 570,
+              "extent": 0.081798,
+              "center": [
+                0.029297,
+                -0.03125,
+                -0.200195
+              ]
+            },
+            {
+              "faces": 186,
+              "vertices": 550,
+              "extent": 0.08596,
+              "center": [
+                -0.036133,
+                0.051758,
+                -0.316406
+              ]
+            },
+            {
+              "faces": 102,
+              "vertices": 292,
+              "extent": 0.086159,
+              "center": [
+                0.005859,
+                0.099609,
+                -0.22168
+              ]
+            },
+            {
+              "faces": 76,
+              "vertices": 228,
+              "extent": 0.08929,
+              "center": [
+                0.017578,
+                -0.018555,
+                0.394531
+              ]
+            },
+            {
+              "faces": 78,
+              "vertices": 233,
+              "extent": 0.08978,
+              "center": [
+                0.022461,
+                0.033203,
+                0.37793
+              ]
+            },
+            {
+              "faces": 206,
+              "vertices": 611,
+              "extent": 0.090373,
+              "center": [
+                0.027344,
+                0.032227,
+                0.262695
+              ]
+            },
+            {
+              "faces": 76,
+              "vertices": 228,
+              "extent": 0.090899,
+              "center": [
+                -0.032227,
+                -0.019531,
+                0.394531
+              ]
+            },
+            {
+              "faces": 156,
+              "vertices": 461,
+              "extent": 0.091067,
+              "center": [
+                -0.02832,
+                -0.029297,
+                0.146484
+              ]
+            },
+            {
+              "faces": 158,
+              "vertices": 464,
+              "extent": 0.09113,
+              "center": [
+                -0.043945,
+                -0.012695,
+                0.171875
+              ]
+            },
+            {
+              "faces": 82,
+              "vertices": 246,
+              "extent": 0.093444,
+              "center": [
+                -0.017578,
+                0.026367,
+                0.393555
+              ]
+            },
+            {
+              "faces": 62,
+              "vertices": 186,
+              "extent": 0.096734,
+              "center": [
+                0.030273,
+                0.036133,
+                0.333984
+              ]
+            },
+            {
+              "faces": 86,
+              "vertices": 258,
+              "extent": 0.09699,
+              "center": [
+                -0.044922,
+                0.048828,
+                0.262695
+              ]
+            },
+            {
+              "faces": 176,
+              "vertices": 504,
+              "extent": 0.100296,
+              "center": [
+                0.019531,
+                -0.032227,
+                0.186523
+              ]
+            },
+            {
+              "faces": 126,
+              "vertices": 376,
+              "extent": 0.102813,
+              "center": [
+                -0.078125,
+                -0.072266,
+                -0.166016
+              ]
+            },
+            {
+              "faces": 159,
+              "vertices": 473,
+              "extent": 0.10487,
+              "center": [
+                0.039062,
+                0.021484,
+                0.15625
+              ]
+            },
+            {
+              "faces": 56,
+              "vertices": 168,
+              "extent": 0.111345,
+              "center": [
+                -0.078125,
+                0.092773,
+                -0.21875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -1.816126,
+        -1.937622,
+        0.0
+      ],
+      "bounds_max": [
+        1.816126,
+        1.937622,
+        8.0
+      ],
+      "size": [
+        3.632252,
+        3.875244,
+        8.0
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Clean\\LodgepolePine_Mature_Clean_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_LodgepolePine_Mature_Clean"
+  }
+}

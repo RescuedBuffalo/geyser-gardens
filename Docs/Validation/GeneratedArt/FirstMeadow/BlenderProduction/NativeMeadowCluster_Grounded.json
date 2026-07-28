@@ -1,0 +1,95 @@
+{
+  "asset": "NativeMeadowCluster_Grounded",
+  "seed": 27112,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\NativeMeadowCluster_Grounded.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\NativeMeadowCluster_Grounded.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 22101,
+    "triangle_count": 7440,
+    "polygon_count": 7404,
+    "material_count": 2,
+    "materials": [
+      "GG_Soil_Plug",
+      "tripo_material_74ea290b-ab52-451b-8375-81b48d75264b"
+    ],
+    "bounds_min": [
+      -1.307436227798462,
+      -1.3226375579833984,
+      0.0
+    ],
+    "bounds_max": [
+      1.3754339218139648,
+      1.3577697277069092,
+      1.1000001430511475
+    ],
+    "size": [
+      2.6828701496124268,
+      2.6804072856903076,
+      1.1000001430511475
+    ],
+    "objects": [
+      {
+        "name": "NativeMeadowCluster_Grounded_Mesh",
+        "vertices": 22101,
+        "polygons": 7404,
+        "material_slots": 2
+      }
+    ]
+  },
+  "source_modular_mesh_count": 2,
+  "export_mesh_count": 1,
+  "recipe": {
+    "reference_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\NativeMeadowCluster_Normalized.glb",
+    "repair": "Closed irregular soil plug added below the presentation mesh.",
+    "grounding_before_plug": {
+      "bounds_min": [
+        -1.024875,
+        -1.026202,
+        0.0
+      ],
+      "bounds_max": [
+        1.024875,
+        1.026202,
+        1.1
+      ],
+      "size": [
+        2.04975,
+        2.052403,
+        1.1
+      ]
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -1.024875,
+        -1.026202,
+        0.0
+      ],
+      "bounds_max": [
+        1.024875,
+        1.026202,
+        1.1
+      ],
+      "size": [
+        2.04975,
+        2.052403,
+        1.1
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadowCluster_Grounded\\NativeMeadowCluster_Grounded_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_NativeMeadowCluster_Grounded"
+  }
+}

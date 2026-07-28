@@ -1,0 +1,429 @@
+{
+  "asset": "LodgepolePine_WindScoured",
+  "seed": 27203,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\LodgepolePine_WindScoured.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\LodgepolePine_WindScoured.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 700,
+    "triangle_count": 1168,
+    "polygon_count": 790,
+    "material_count": 4,
+    "materials": [
+      "GG_Bark",
+      "GG_Bark_Cut",
+      "GG_Pine_Needles",
+      "GG_Pine_Needles_Light"
+    ],
+    "bounds_min": [
+      -1.4084688425064087,
+      -0.8743399381637573,
+      -0.13985054194927216
+    ],
+    "bounds_max": [
+      1.9098889827728271,
+      0.8743395805358887,
+      6.814115047454834
+    ],
+    "size": [
+      3.3183579444885254,
+      1.748679518699646,
+      6.953965663909912
+    ],
+    "objects": [
+      {
+        "name": "LodgepolePine_WindScoured_Mesh",
+        "vertices": 700,
+        "polygons": 790,
+        "material_slots": 4
+      }
+    ]
+  },
+  "source_modular_mesh_count": 4,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "faceted tapered trunk",
+      "five seated root flares",
+      "6 branch whorls",
+      "overlapping foliage clumps",
+      "pointed crown leader"
+    ],
+    "proportions": {
+      "height_metres": 6.4,
+      "crown_start_ratio": 0.18,
+      "base_radius_ratio": 0.055,
+      "wind_scoured": true
+    },
+    "interface_audit": [
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_0_0",
+        "parent_anchor": [
+          0.17183,
+          0.0,
+          1.77371
+        ],
+        "foliage_anchor": [
+          1.41637,
+          0.04158,
+          1.90826
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_0_1",
+        "parent_anchor": [
+          0.17183,
+          0.0,
+          1.77371
+        ],
+        "foliage_anchor": [
+          0.18846,
+          0.49481,
+          1.80863
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_0_2",
+        "parent_anchor": [
+          0.17183,
+          0.0,
+          1.77371
+        ],
+        "foliage_anchor": [
+          -0.36988,
+          0.00116,
+          1.84313
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_0_3",
+        "parent_anchor": [
+          0.17183,
+          0.0,
+          1.77371
+        ],
+        "foliage_anchor": [
+          0.09388,
+          -0.47175,
+          1.8296
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_1_0",
+        "parent_anchor": [
+          0.23206,
+          0.0,
+          2.39543
+        ],
+        "foliage_anchor": [
+          1.16316,
+          0.47715,
+          2.53194
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_1_1",
+        "parent_anchor": [
+          0.23206,
+          0.0,
+          2.39543
+        ],
+        "foliage_anchor": [
+          -0.00037,
+          0.39694,
+          2.42866
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_1_2",
+        "parent_anchor": [
+          0.23206,
+          0.0,
+          2.39543
+        ],
+        "foliage_anchor": [
+          -0.23086,
+          -0.18288,
+          2.42855
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_1_3",
+        "parent_anchor": [
+          0.23206,
+          0.0,
+          2.39543
+        ],
+        "foliage_anchor": [
+          0.65703,
+          -0.63847,
+          2.46562
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_2_0",
+        "parent_anchor": [
+          0.29229,
+          0.0,
+          3.01714
+        ],
+        "foliage_anchor": [
+          0.47157,
+          0.54459,
+          3.07681
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_2_1",
+        "parent_anchor": [
+          0.29229,
+          0.0,
+          3.01714
+        ],
+        "foliage_anchor": [
+          -0.12979,
+          0.18816,
+          3.0612
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_2_2",
+        "parent_anchor": [
+          0.29229,
+          0.0,
+          3.01714
+        ],
+        "foliage_anchor": [
+          0.15768,
+          -0.39916,
+          3.04363
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_2_3",
+        "parent_anchor": [
+          0.29229,
+          0.0,
+          3.01714
+        ],
+        "foliage_anchor": [
+          1.23808,
+          -0.37022,
+          3.15771
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_3_0",
+        "parent_anchor": [
+          0.35251,
+          0.0,
+          3.63886
+        ],
+        "foliage_anchor": [
+          0.28023,
+          0.38092,
+          3.66153
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_3_1",
+        "parent_anchor": [
+          0.35251,
+          0.0,
+          3.63886
+        ],
+        "foliage_anchor": [
+          -0.06816,
+          -0.11001,
+          3.66332
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_3_2",
+        "parent_anchor": [
+          0.35251,
+          0.0,
+          3.63886
+        ],
+        "foliage_anchor": [
+          0.34417,
+          -0.38612,
+          3.70941
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_3_3",
+        "parent_anchor": [
+          0.35251,
+          0.0,
+          3.63886
+        ],
+        "foliage_anchor": [
+          1.36178,
+          0.01033,
+          3.80483
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_4_0",
+        "parent_anchor": [
+          0.41274,
+          0.0,
+          4.26057
+        ],
+        "foliage_anchor": [
+          0.19385,
+          0.29941,
+          4.29774
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_4_1",
+        "parent_anchor": [
+          0.41274,
+          0.0,
+          4.26057
+        ],
+        "foliage_anchor": [
+          0.13405,
+          -0.25808,
+          4.31017
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_4_2",
+        "parent_anchor": [
+          0.41274,
+          0.0,
+          4.26057
+        ],
+        "foliage_anchor": [
+          0.87844,
+          -0.5026,
+          4.31504
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_4_3",
+        "parent_anchor": [
+          0.41274,
+          0.0,
+          4.26057
+        ],
+        "foliage_anchor": [
+          1.10331,
+          0.41774,
+          4.37496
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_5_0",
+        "parent_anchor": [
+          0.47297,
+          0.0,
+          4.88229
+        ],
+        "foliage_anchor": [
+          0.12249,
+          0.10513,
+          4.90974
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_5_1",
+        "parent_anchor": [
+          0.47297,
+          0.0,
+          4.88229
+        ],
+        "foliage_anchor": [
+          0.37843,
+          -0.31505,
+          4.90751
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_5_2",
+        "parent_anchor": [
+          0.47297,
+          0.0,
+          4.88229
+        ],
+        "foliage_anchor": [
+          1.22972,
+          -0.26971,
+          5.01723
+        ],
+        "signed_start_gap": -0.1152
+      },
+      {
+        "branch": "LodgepolePine_WindScoured_Branch_5_3",
+        "parent_anchor": [
+          0.47297,
+          0.0,
+          4.88229
+        ],
+        "foliage_anchor": [
+          0.70075,
+          0.45454,
+          4.92199
+        ],
+        "signed_start_gap": -0.1152
+      }
+    ],
+    "contact_audit": {
+      "bounds_min": [
+        -1.501119,
+        -0.874339,
+        0.0
+      ],
+      "bounds_max": [
+        1.501119,
+        0.874339,
+        6.758312
+      ],
+      "size": [
+        3.002239,
+        1.748678,
+        6.758312
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_WindScoured\\LodgepolePine_WindScoured_bottom.png"
+  ],
+  "validation": {
+    "grounded": false,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_LodgepolePine_WindScoured"
+  }
+}

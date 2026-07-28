@@ -1,0 +1,102 @@
+{
+  "asset": "MineralSpring_Dry",
+  "seed": 27401,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\MineralSpring_Dry.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\MineralSpring_Dry.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 312,
+    "triangle_count": 536,
+    "polygon_count": 416,
+    "material_count": 4,
+    "materials": [
+      "GG_Spring_Bank",
+      "GG_Spring_DryBed",
+      "GG_Spring_Rock",
+      "GG_Spring_Rock_Light"
+    ],
+    "bounds_min": [
+      -3.1682300567626953,
+      -2.167222023010254,
+      0.0
+    ],
+    "bounds_max": [
+      3.1682300567626953,
+      2.167222023010254,
+      1.2259420156478882
+    ],
+    "size": [
+      6.336460113525391,
+      4.334444046020508,
+      1.2259420156478882
+    ],
+    "objects": [
+      {
+        "name": "MineralSpring_Dry_Mesh",
+        "vertices": 312,
+        "polygons": 416,
+        "material_slots": 4
+      }
+    ]
+  },
+  "source_modular_mesh_count": 4,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "closed irregular bank base",
+      "closed dry upper and lower beds",
+      "closed dry or water channel",
+      "independent rock module",
+      "independent reed module",
+      "independent closed water modules"
+    ],
+    "state": "dry",
+    "water_modules": [],
+    "interface_audit": [
+      {
+        "interface": "bank to terrain",
+        "signed_gap": 0.0
+      },
+      {
+        "interface": "water to bed",
+        "intentional_overlap_metres": 0.0
+      },
+      {
+        "interface": "rocks to bank",
+        "placement": "rock centers overlap the bank top plane"
+      }
+    ],
+    "contact_audit": {
+      "bounds_min": [
+        -3.16823,
+        -2.167222,
+        0.0
+      ],
+      "bounds_max": [
+        3.16823,
+        2.167222,
+        1.225942
+      ],
+      "size": [
+        6.33646,
+        4.334444,
+        1.225942
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Dry\\MineralSpring_Dry_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_MineralSpring_Dry"
+  }
+}

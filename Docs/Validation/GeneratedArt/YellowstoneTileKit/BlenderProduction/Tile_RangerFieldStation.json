@@ -1,0 +1,97 @@
+{
+  "asset": "Tile_RangerFieldStation",
+  "seed": 30201,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\Processed\\BlenderProduction\\Tile_RangerFieldStation.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\BlenderSource\\Tile_RangerFieldStation.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 235,
+    "triangle_count": 318,
+    "polygon_count": 205,
+    "material_count": 8,
+    "materials": [
+      "GG_Tile_Grass",
+      "GG_Tile_GrassLight",
+      "GG_Tile_Metal",
+      "GG_Tile_Path",
+      "GG_Tile_Roof",
+      "GG_Tile_Solar",
+      "GG_Tile_Wood",
+      "GG_Tile_WoodLight"
+    ],
+    "bounds_min": [
+      -5.213644981384277,
+      -4.402405261993408,
+      0.0
+    ],
+    "bounds_max": [
+      5.21877384185791,
+      4.472439765930176,
+      3.6761012077331543
+    ],
+    "size": [
+      10.432418823242188,
+      8.874845504760742,
+      3.6761012077331543
+    ],
+    "objects": [
+      {
+        "name": "Tile_RangerFieldStation_Mesh",
+        "vertices": 235,
+        "polygons": 205,
+        "material_slots": 8
+      }
+    ]
+  },
+  "source_modular_mesh_count": 8,
+  "export_mesh_count": 1,
+  "recipe": {
+    "land_story": "A compact off-grid ranger field station that leaves most of the meadow intact.",
+    "features": [
+      "timber cabin",
+      "pitched dark roof",
+      "solar panel",
+      "field table",
+      "native verge"
+    ],
+    "tile_contract": {
+      "unity_hex_radius_metres": 8.5,
+      "maximum_dressing_radius_metres": 7.45,
+      "measured_dressing_radius_metres": 6.9105,
+      "terrain_slab_included": false,
+      "grounded": true
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -5.267982,
+        -4.472439,
+        0.0
+      ],
+      "bounds_max": [
+        5.267982,
+        4.47244,
+        4.306883
+      ],
+      "size": [
+        10.535964,
+        8.94488,
+        4.306883
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_RangerFieldStation\\Tile_RangerFieldStation_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_Tile_RangerFieldStation"
+  }
+}

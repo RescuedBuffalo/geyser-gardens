@@ -1,0 +1,94 @@
+{
+  "asset": "NativeMeadow_Healthy",
+  "seed": 27303,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\NativeMeadow_Healthy.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\NativeMeadow_Healthy.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 1273,
+    "triangle_count": 1770,
+    "polygon_count": 1483,
+    "material_count": 8,
+    "materials": [
+      "GG_Flower_Stem",
+      "GG_Flower_White",
+      "GG_Flower_Yellow",
+      "GG_Meadow_Grass",
+      "GG_Meadow_Grass_Light",
+      "GG_Meadow_Soil",
+      "GG_Sage",
+      "GG_Sage_Stem"
+    ],
+    "bounds_min": [
+      -1.2573037147521973,
+      -0.8646720051765442,
+      0.0
+    ],
+    "bounds_max": [
+      1.152954339981079,
+      0.9386372566223145,
+      0.9026410579681396
+    ],
+    "size": [
+      2.4102580547332764,
+      1.8033092021942139,
+      0.9026410579681396
+    ],
+    "objects": [
+      {
+        "name": "NativeMeadow_Healthy_Mesh",
+        "vertices": 1273,
+        "polygons": 1483,
+        "material_slots": 8
+      }
+    ]
+  },
+  "source_modular_mesh_count": 8,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "closed irregular grounding mat",
+      "27 grass tufts",
+      "4 sage clumps",
+      "8 flower stems"
+    ],
+    "density": {
+      "tuft_count": 27,
+      "flower_count": 8,
+      "sage_count": 4,
+      "footprint_radius": 1.28
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -1.257304,
+        -1.160037,
+        0.0
+      ],
+      "bounds_max": [
+        1.257304,
+        1.160037,
+        0.902641
+      ],
+      "size": [
+        2.514607,
+        2.320073,
+        0.902641
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\NativeMeadow_Healthy\\NativeMeadow_Healthy_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_NativeMeadow_Healthy"
+  }
+}

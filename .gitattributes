@@ -9,7 +9,7 @@
 # Define macros (only works in top-level gitattributes files)
 [attr]lfs               filter=lfs diff=lfs merge=lfs -text
 [attr]unity-json        eol=lf linguist-language=json
-[attr]unity-yaml        merge=unityyamlmerge eol=lf linguist-language=yaml
+[attr]unity-yaml        merge=unityyamlmerge eol=lf linguist-language=yaml whitespace=-trailing-space
 
 # Optionally collapse Unity YAML files on GitHub diffs
 # [attr]unity-yaml        merge=unityyamlmerge text linguist-language=yaml linguist-generated
@@ -70,6 +70,11 @@
 Assets/Plugins/**           linguist-generated
 Packages/packages-lock.json linguist-generated
 
+# Preserve vendor formatting without making first-party whitespace checks noisy.
+Assets/LudoAIPlugin/**      whitespace=-trailing-space,-space-before-tab
+Assets/README.md            whitespace=-trailing-space
+Skills/vendor/**            whitespace=-trailing-space,-space-before-tab
+
 # Unity LFS
 *.cubemap               lfs
 *.unitypackage          lfs
@@ -85,6 +90,7 @@ Packages/packages-lock.json linguist-generated
 *.dxf                   lfs
 *.FBX                   lfs
 *.fbx                   lfs
+*.glb                   lfs
 *.jas                   lfs
 *.lws                   lfs
 *.lxo                   lfs

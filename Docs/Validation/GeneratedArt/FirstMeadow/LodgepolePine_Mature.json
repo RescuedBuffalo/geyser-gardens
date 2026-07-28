@@ -1,0 +1,98 @@
+{
+  "source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Models\\LodgepolePine_Mature_Scenario.glb",
+  "normalized_output": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\LodgepolePine_Mature_Normalized.glb",
+  "target_height_metres": 8.0,
+  "before": {
+    "mesh_count": 1,
+    "vertex_count": 16856,
+    "triangle_count": 10831,
+    "polygon_count": 10831,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_2881f37f-0261-489d-9d72-6d4f4aa16a1d"
+    ],
+    "bounds_min": [
+      -0.3405236303806305,
+      -0.36330416798591614,
+      -0.75
+    ],
+    "bounds_max": [
+      0.3405236303806305,
+      0.36330416798591614,
+      0.75
+    ],
+    "size": [
+      0.681047260761261,
+      0.7266083359718323,
+      1.5
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_2881f37f-0261-489d-9d72-6d4f4aa16a1d",
+        "vertices": 16856,
+        "polygons": 10831,
+        "material_slots": 1
+      }
+    ]
+  },
+  "normalization": {
+    "scale_factor": 5.333333333333333,
+    "bounds_min": [
+      -1.8161259889602661,
+      -1.9376221895217896,
+      0.0
+    ],
+    "bounds_max": [
+      1.8161259889602661,
+      1.9376221895217896,
+      8.0
+    ],
+    "size_metres": [
+      3.6322519779205322,
+      3.875244379043579,
+      8.0
+    ]
+  },
+  "after": {
+    "mesh_count": 1,
+    "vertex_count": 16856,
+    "triangle_count": 10831,
+    "polygon_count": 10831,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_2881f37f-0261-489d-9d72-6d4f4aa16a1d"
+    ],
+    "bounds_min": [
+      -1.816125750541687,
+      -1.9376219511032104,
+      0.0
+    ],
+    "bounds_max": [
+      1.816125750541687,
+      1.9376219511032104,
+      8.0
+    ],
+    "size": [
+      3.632251501083374,
+      3.875243902206421,
+      8.0
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_2881f37f-0261-489d-9d72-6d4f4aa16a1d",
+        "vertices": 16856,
+        "polygons": 10831,
+        "material_slots": 1
+      }
+    ]
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\LodgepolePine_Mature\\LodgepolePine_Mature_Normalized_bottom.png"
+  ]
+}

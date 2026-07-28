@@ -1,0 +1,93 @@
+{
+  "asset": "Tile_ThermalNatural",
+  "seed": 30103,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\Processed\\BlenderProduction\\Tile_ThermalNatural.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\BlenderSource\\Tile_ThermalNatural.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 256,
+    "triangle_count": 436,
+    "polygon_count": 310,
+    "material_count": 5,
+    "materials": [
+      "GG_Tile_Mineral",
+      "GG_Tile_MineralLight",
+      "GG_Tile_Reed",
+      "GG_Tile_ThermalStone",
+      "GG_Tile_ThermalWater"
+    ],
+    "bounds_min": [
+      -5.540580749511719,
+      -4.277580738067627,
+      0.0
+    ],
+    "bounds_max": [
+      5.540580749511719,
+      4.277580738067627,
+      1.083499550819397
+    ],
+    "size": [
+      11.081161499023438,
+      8.555161476135254,
+      1.083499550819397
+    ],
+    "objects": [
+      {
+        "name": "Tile_ThermalNatural_Mesh",
+        "vertices": 256,
+        "polygons": 310,
+        "material_slots": 5
+      }
+    ]
+  },
+  "source_modular_mesh_count": 5,
+  "export_mesh_count": 1,
+  "recipe": {
+    "land_story": "A bright mineral spring with a broken stone rim and restrained wetland growth.",
+    "features": [
+      "irregular mineral bank",
+      "turquoise pool",
+      "twelve rim stones",
+      "four reed clumps"
+    ],
+    "tile_contract": {
+      "unity_hex_radius_metres": 8.5,
+      "maximum_dressing_radius_metres": 7.45,
+      "measured_dressing_radius_metres": 6.9997,
+      "terrain_slab_included": false,
+      "grounded": true
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -5.540581,
+        -4.277581,
+        0.0
+      ],
+      "bounds_max": [
+        5.540581,
+        4.277581,
+        1.0835
+      ],
+      "size": [
+        11.081161,
+        8.555161,
+        1.0835
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ThermalNatural\\Tile_ThermalNatural_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_Tile_ThermalNatural"
+  }
+}

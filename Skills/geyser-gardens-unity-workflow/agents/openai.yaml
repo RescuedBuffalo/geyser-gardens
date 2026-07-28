@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geyser Gardens Unity Workflow"
+  short_description: "Implement and validate Geyser Gardens changes"
+  default_prompt: "Use $geyser-gardens-unity-workflow to implement and validate this Geyser Gardens Unity change."

@@ -1,0 +1,485 @@
+{
+  "asset": "LodgepolePine_Mature_Optimized",
+  "seed": 27202,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\LodgepolePine_Mature_Optimized.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\LodgepolePine_Mature_Optimized.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 796,
+    "triangle_count": 1328,
+    "polygon_count": 902,
+    "material_count": 4,
+    "materials": [
+      "GG_Bark",
+      "GG_Bark_Cut",
+      "GG_Pine_Needles",
+      "GG_Pine_Needles_Light"
+    ],
+    "bounds_min": [
+      -1.9914054870605469,
+      -1.6680352687835693,
+      0.0
+    ],
+    "bounds_max": [
+      1.9914054870605469,
+      1.6680350303649902,
+      8.384437561035156
+    ],
+    "size": [
+      3.9828109741210938,
+      3.3360702991485596,
+      8.384437561035156
+    ],
+    "objects": [
+      {
+        "name": "LodgepolePine_Mature_Optimized_Mesh",
+        "vertices": 796,
+        "polygons": 902,
+        "material_slots": 4
+      }
+    ]
+  },
+  "source_modular_mesh_count": 4,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "faceted tapered trunk",
+      "five seated root flares",
+      "7 branch whorls",
+      "overlapping foliage clumps",
+      "pointed crown leader"
+    ],
+    "proportions": {
+      "height_metres": 8.0,
+      "crown_start_ratio": 0.18,
+      "base_radius_ratio": 0.055,
+      "wind_scoured": false
+    },
+    "interface_audit": [
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_0_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.12
+        ],
+        "foliage_anchor": [
+          1.34825,
+          0.18761,
+          2.21475
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_0_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.12
+        ],
+        "foliage_anchor": [
+          -0.03373,
+          1.20083,
+          2.27195
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_0_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.12
+        ],
+        "foliage_anchor": [
+          -1.35907,
+          -0.11184,
+          2.26969
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_0_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.12
+        ],
+        "foliage_anchor": [
+          0.13929,
+          -1.19493,
+          2.31735
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_1_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.8
+        ],
+        "foliage_anchor": [
+          1.00529,
+          0.71138,
+          2.8829
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_1_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.8
+        ],
+        "foliage_anchor": [
+          -0.85848,
+          0.84733,
+          2.87111
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_1_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.8
+        ],
+        "foliage_anchor": [
+          -0.97953,
+          -0.73868,
+          3.02001
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_1_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          2.8
+        ],
+        "foliage_anchor": [
+          0.58154,
+          -1.01331,
+          2.93092
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_2_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          3.48
+        ],
+        "foliage_anchor": [
+          0.66671,
+          0.89385,
+          3.58597
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_2_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          3.48
+        ],
+        "foliage_anchor": [
+          -1.12618,
+          0.40129,
+          3.60658
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_2_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          3.48
+        ],
+        "foliage_anchor": [
+          -0.61585,
+          -0.92167,
+          3.63158
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_2_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          3.48
+        ],
+        "foliage_anchor": [
+          1.01454,
+          -0.58831,
+          3.60269
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_3_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.16
+        ],
+        "foliage_anchor": [
+          -0.05629,
+          1.00198,
+          4.22401
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_3_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.16
+        ],
+        "foliage_anchor": [
+          -1.13172,
+          -0.1207,
+          4.27874
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_3_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.16
+        ],
+        "foliage_anchor": [
+          0.19006,
+          -0.98916,
+          4.23124
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_3_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.16
+        ],
+        "foliage_anchor": [
+          1.12504,
+          0.16199,
+          4.22309
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_4_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.84
+        ],
+        "foliage_anchor": [
+          -0.78045,
+          0.6377,
+          4.95536
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_4_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.84
+        ],
+        "foliage_anchor": [
+          -0.82579,
+          -0.59182,
+          5.02151
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_4_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.84
+        ],
+        "foliage_anchor": [
+          0.66873,
+          -0.72941,
+          5.01932
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_4_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          4.84
+        ],
+        "foliage_anchor": [
+          0.82058,
+          0.59742,
+          4.96083
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_5_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          5.52
+        ],
+        "foliage_anchor": [
+          -0.89116,
+          0.37946,
+          5.65587
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_5_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          5.52
+        ],
+        "foliage_anchor": [
+          -0.29462,
+          -0.83173,
+          5.64388
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_5_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          5.52
+        ],
+        "foliage_anchor": [
+          0.94213,
+          -0.26761,
+          5.65974
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_5_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          5.52
+        ],
+        "foliage_anchor": [
+          0.23194,
+          0.84695,
+          5.67472
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_6_0",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          6.2
+        ],
+        "foliage_anchor": [
+          -0.87174,
+          -0.24466,
+          6.27613
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_6_1",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          6.2
+        ],
+        "foliage_anchor": [
+          0.18733,
+          -0.78814,
+          6.29942
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_6_2",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          6.2
+        ],
+        "foliage_anchor": [
+          0.88589,
+          0.2015,
+          6.32987
+        ],
+        "signed_start_gap": -0.144
+      },
+      {
+        "branch": "LodgepolePine_Mature_Optimized_Branch_6_3",
+        "parent_anchor": [
+          0.0,
+          0.0,
+          6.2
+        ],
+        "foliage_anchor": [
+          -0.31019,
+          0.75752,
+          6.34975
+        ],
+        "signed_start_gap": -0.144
+      }
+    ],
+    "contact_audit": {
+      "bounds_min": [
+        -1.991405,
+        -1.668035,
+        0.0
+      ],
+      "bounds_max": [
+        1.991405,
+        1.668035,
+        8.384438
+      ],
+      "size": [
+        3.98281,
+        3.33607,
+        8.384438
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Mature_Optimized\\LodgepolePine_Mature_Optimized_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_LodgepolePine_Mature_Optimized"
+  }
+}

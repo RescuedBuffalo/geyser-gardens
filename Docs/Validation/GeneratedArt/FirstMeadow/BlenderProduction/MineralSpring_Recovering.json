@@ -1,0 +1,108 @@
+{
+  "asset": "MineralSpring_Recovering",
+  "seed": 27402,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\MineralSpring_Recovering.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\MineralSpring_Recovering.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 383,
+    "triangle_count": 642,
+    "polygon_count": 473,
+    "material_count": 7,
+    "materials": [
+      "GG_Mineral_Water",
+      "GG_Mineral_Water_Light",
+      "GG_Spring_Bank",
+      "GG_Spring_DryBed",
+      "GG_Spring_Reeds",
+      "GG_Spring_Rock",
+      "GG_Spring_Rock_Light"
+    ],
+    "bounds_min": [
+      -3.330371379852295,
+      -2.2654426097869873,
+      0.0
+    ],
+    "bounds_max": [
+      3.330371379852295,
+      2.2654426097869873,
+      1.2528491020202637
+    ],
+    "size": [
+      6.66074275970459,
+      4.530885219573975,
+      1.2528491020202637
+    ],
+    "objects": [
+      {
+        "name": "MineralSpring_Recovering_Mesh",
+        "vertices": 383,
+        "polygons": 473,
+        "material_slots": 7
+      }
+    ]
+  },
+  "source_modular_mesh_count": 7,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "closed irregular bank base",
+      "closed dry upper and lower beds",
+      "closed dry or water channel",
+      "independent rock module",
+      "independent reed module",
+      "independent closed water modules"
+    ],
+    "state": "recovering",
+    "water_modules": [
+      "lower pool",
+      "closed channel"
+    ],
+    "interface_audit": [
+      {
+        "interface": "bank to terrain",
+        "signed_gap": 0.0
+      },
+      {
+        "interface": "water to bed",
+        "intentional_overlap_metres": 0.002
+      },
+      {
+        "interface": "rocks to bank",
+        "placement": "rock centers overlap the bank top plane"
+      }
+    ],
+    "contact_audit": {
+      "bounds_min": [
+        -3.330371,
+        -2.265443,
+        0.0
+      ],
+      "bounds_max": [
+        3.330371,
+        2.265443,
+        1.252849
+      ],
+      "size": [
+        6.660743,
+        4.530885,
+        1.252849
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\MineralSpring_Recovering\\MineralSpring_Recovering_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_MineralSpring_Recovering"
+  }
+}

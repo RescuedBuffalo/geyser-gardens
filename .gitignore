@@ -20,6 +20,12 @@
 /[Uu]ser[Ss]ettings/
 *.log
 
+# Local agent, editor-assistant, and working-capture state.
+/.Aura/
+/.claude/
+/Packages/Aura/
+/Captures/
+
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be committed to version control.
 *.blend1
 *.blend1.meta

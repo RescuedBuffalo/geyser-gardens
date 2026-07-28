@@ -1,0 +1,98 @@
+{
+  "source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Models\\RestoredMineralSpring_Scenario.glb",
+  "normalized_output": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\RestoredMineralSpring_Normalized.glb",
+  "target_height_metres": 1.2,
+  "before": {
+    "mesh_count": 1,
+    "vertex_count": 16879,
+    "triangle_count": 11847,
+    "polygon_count": 11847,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_51c24092-50cf-43d8-8e7e-9c6b34d6c2be"
+    ],
+    "bounds_min": [
+      -0.2571123540401459,
+      -0.2841016352176666,
+      -0.10000000149011612
+    ],
+    "bounds_max": [
+      0.2571123540401459,
+      0.2841016352176666,
+      0.10000000149011612
+    ],
+    "size": [
+      0.5142247080802917,
+      0.5682032704353333,
+      0.20000000298023224
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_51c24092-50cf-43d8-8e7e-9c6b34d6c2be",
+        "vertices": 16879,
+        "polygons": 11847,
+        "material_slots": 1
+      }
+    ]
+  },
+  "normalization": {
+    "scale_factor": 5.999999910593034,
+    "bounds_min": [
+      -1.5426740646362305,
+      -1.7046098709106445,
+      0.0
+    ],
+    "bounds_max": [
+      1.5426740646362305,
+      1.7046098709106445,
+      1.2000000476837158
+    ],
+    "size_metres": [
+      3.085348129272461,
+      3.409219741821289,
+      1.2000000476837158
+    ]
+  },
+  "after": {
+    "mesh_count": 1,
+    "vertex_count": 16879,
+    "triangle_count": 11847,
+    "polygon_count": 11847,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_51c24092-50cf-43d8-8e7e-9c6b34d6c2be"
+    ],
+    "bounds_min": [
+      -1.542673945426941,
+      -1.7046096324920654,
+      0.0
+    ],
+    "bounds_max": [
+      1.542673945426941,
+      1.7046096324920654,
+      1.2000000476837158
+    ],
+    "size": [
+      3.085347890853882,
+      3.409219264984131,
+      1.2000000476837158
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_51c24092-50cf-43d8-8e7e-9c6b34d6c2be",
+        "vertices": 16879,
+        "polygons": 11847,
+        "material_slots": 1
+      }
+    ]
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\RestoredMineralSpring\\RestoredMineralSpring_Normalized_bottom.png"
+  ]
+}

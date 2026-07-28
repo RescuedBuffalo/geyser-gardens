@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geyser Gardens Depth Design"
+  short_description: "Design deeper connected park gameplay systems"
+  default_prompt: "Use $geyser-gardens-depth-design to deepen this Geyser Gardens gameplay system."

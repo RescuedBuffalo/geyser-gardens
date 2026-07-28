@@ -1,0 +1,90 @@
+{
+  "asset": "LodgepolePine_Fallen",
+  "seed": 27204,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\BlenderProduction\\LodgepolePine_Fallen.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\BlenderSource\\LodgepolePine_Fallen.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 102,
+    "triangle_count": 172,
+    "polygon_count": 115,
+    "material_count": 3,
+    "materials": [
+      "GG_Deadwood",
+      "GG_Deadwood_Cut",
+      "GG_Moss"
+    ],
+    "bounds_min": [
+      -2.4527041912078857,
+      -0.8751275539398193,
+      -0.004357013385742903
+    ],
+    "bounds_max": [
+      2.5080761909484863,
+      0.8914662003517151,
+      0.9888051748275757
+    ],
+    "size": [
+      4.960780143737793,
+      1.7665936946868896,
+      0.993162214756012
+    ],
+    "objects": [
+      {
+        "name": "LodgepolePine_Fallen_Mesh",
+        "vertices": 102,
+        "polygons": 115,
+        "material_slots": 3
+      }
+    ]
+  },
+  "source_modular_mesh_count": 3,
+  "export_mesh_count": 1,
+  "recipe": {
+    "anatomy": [
+      "closed tapered log",
+      "faceted cut end",
+      "three seated branch stubs",
+      "three restrained moss clumps"
+    ],
+    "interface_audit": [
+      {
+        "part": "log",
+        "intended_contact": "terrain",
+        "minimum_z": -0.0
+      }
+    ],
+    "contact_audit": {
+      "bounds_min": [
+        -2.452704,
+        -0.875128,
+        -0.0
+      ],
+      "bounds_max": [
+        2.452704,
+        0.875128,
+        0.988805
+      ],
+      "size": [
+        4.905408,
+        1.750255,
+        0.988805
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\BlenderProduction\\LodgepolePine_Fallen\\LodgepolePine_Fallen_bottom.png"
+  ],
+  "validation": {
+    "grounded": false,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_LodgepolePine_Fallen"
+  }
+}

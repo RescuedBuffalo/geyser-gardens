@@ -1,0 +1,92 @@
+{
+  "asset": "Tile_PineGroveNatural",
+  "seed": 30102,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\Processed\\BlenderProduction\\Tile_PineGroveNatural.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\BlenderSource\\Tile_PineGroveNatural.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 486,
+    "triangle_count": 840,
+    "polygon_count": 405,
+    "material_count": 5,
+    "materials": [
+      "GG_Tile_Bark",
+      "GG_Tile_Pine",
+      "GG_Tile_PineLight",
+      "GG_Tile_Stone",
+      "GG_Tile_Understory"
+    ],
+    "bounds_min": [
+      -5.4830498695373535,
+      -4.756762504577637,
+      0.0
+    ],
+    "bounds_max": [
+      5.483048915863037,
+      4.756762504577637,
+      5.748724937438965
+    ],
+    "size": [
+      10.96609878540039,
+      9.513525009155273,
+      5.748724937438965
+    ],
+    "objects": [
+      {
+        "name": "Tile_PineGroveNatural_Mesh",
+        "vertices": 486,
+        "polygons": 405,
+        "material_slots": 5
+      }
+    ]
+  },
+  "source_modular_mesh_count": 5,
+  "export_mesh_count": 1,
+  "recipe": {
+    "land_story": "An airy lodgepole grove with readable trunks and a walkable understory.",
+    "features": [
+      "five varied pines",
+      "five understory shrubs",
+      "three glacial stones"
+    ],
+    "tile_contract": {
+      "unity_hex_radius_metres": 8.5,
+      "maximum_dressing_radius_metres": 7.45,
+      "measured_dressing_radius_metres": 7.2588,
+      "terrain_slab_included": false,
+      "grounded": true
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -5.48305,
+        -4.756762,
+        0.0
+      ],
+      "bounds_max": [
+        5.483049,
+        4.756763,
+        5.748725
+      ],
+      "size": [
+        10.966099,
+        9.513525,
+        5.748725
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_PineGroveNatural\\Tile_PineGroveNatural_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_Tile_PineGroveNatural"
+  }
+}

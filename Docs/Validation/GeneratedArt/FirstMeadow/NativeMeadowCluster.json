@@ -1,0 +1,98 @@
+{
+  "source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Models\\NativeMeadowCluster_Scenario.glb",
+  "normalized_output": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneFoundation\\FirstMeadowHabitatKit\\Processed\\NativeMeadowCluster_Normalized.glb",
+  "target_height_metres": 1.1,
+  "before": {
+    "mesh_count": 1,
+    "vertex_count": 15354,
+    "triangle_count": 7388,
+    "polygon_count": 7388,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_74ea290b-ab52-451b-8375-81b48d75264b"
+    ],
+    "bounds_min": [
+      -0.4658522605895996,
+      -0.4664553999900818,
+      -0.25
+    ],
+    "bounds_max": [
+      0.4658522605895996,
+      0.4664553999900818,
+      0.25
+    ],
+    "size": [
+      0.9317045211791992,
+      0.9329107999801636,
+      0.5
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_74ea290b-ab52-451b-8375-81b48d75264b",
+        "vertices": 15354,
+        "polygons": 7388,
+        "material_slots": 1
+      }
+    ]
+  },
+  "normalization": {
+    "scale_factor": 2.2,
+    "bounds_min": [
+      -1.0248749256134033,
+      -1.0262019634246826,
+      0.0
+    ],
+    "bounds_max": [
+      1.0248749256134033,
+      1.0262019634246826,
+      1.100000023841858
+    ],
+    "size_metres": [
+      2.0497498512268066,
+      2.0524039268493652,
+      1.100000023841858
+    ]
+  },
+  "after": {
+    "mesh_count": 1,
+    "vertex_count": 15354,
+    "triangle_count": 7388,
+    "polygon_count": 7388,
+    "material_count": 1,
+    "materials": [
+      "tripo_material_74ea290b-ab52-451b-8375-81b48d75264b"
+    ],
+    "bounds_min": [
+      -1.0248748064041138,
+      -1.0262017250061035,
+      0.0
+    ],
+    "bounds_max": [
+      1.0248748064041138,
+      1.0262017250061035,
+      1.100000023841858
+    ],
+    "size": [
+      2.0497496128082275,
+      2.052403450012207,
+      1.100000023841858
+    ],
+    "objects": [
+      {
+        "name": "tripo_node_74ea290b-ab52-451b-8375-81b48d75264b",
+        "vertices": 15354,
+        "polygons": 7388,
+        "material_slots": 1
+      }
+    ]
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\FirstMeadow\\NativeMeadowCluster\\NativeMeadowCluster_Normalized_bottom.png"
+  ]
+}

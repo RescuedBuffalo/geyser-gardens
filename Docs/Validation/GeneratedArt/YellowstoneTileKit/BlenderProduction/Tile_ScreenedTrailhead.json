@@ -1,0 +1,95 @@
+{
+  "asset": "Tile_ScreenedTrailhead",
+  "seed": 30202,
+  "glb": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\Processed\\BlenderProduction\\Tile_ScreenedTrailhead.glb",
+  "blend_source": "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Assets\\GeyserGardens\\Art\\Generated\\YellowstoneTileKit\\BlenderSource\\Tile_ScreenedTrailhead.blend",
+  "metrics": {
+    "mesh_count": 1,
+    "vertex_count": 386,
+    "triangle_count": 636,
+    "polygon_count": 261,
+    "material_count": 7,
+    "materials": [
+      "GG_Tile_Bark",
+      "GG_Tile_Path",
+      "GG_Tile_Pine",
+      "GG_Tile_PineLight",
+      "GG_Tile_Screen",
+      "GG_Tile_Wood",
+      "GG_Tile_WoodLight"
+    ],
+    "bounds_min": [
+      -6.5250563621521,
+      -4.415086269378662,
+      2.9802322387695312e-08
+    ],
+    "bounds_max": [
+      6.460920333862305,
+      5.360039710998535,
+      4.610999584197998
+    ],
+    "size": [
+      12.985977172851562,
+      9.775125503540039,
+      4.610999584197998
+    ],
+    "objects": [
+      {
+        "name": "Tile_ScreenedTrailhead_Mesh",
+        "vertices": 386,
+        "polygons": 261,
+        "material_slots": 7
+      }
+    ]
+  },
+  "source_modular_mesh_count": 7,
+  "export_mesh_count": 1,
+  "recipe": {
+    "land_story": "A screened forest trailhead that guides people without dominating habitat.",
+    "features": [
+      "curved timber walk",
+      "wildlife screen",
+      "trail sign",
+      "three framing pines"
+    ],
+    "tile_contract": {
+      "unity_hex_radius_metres": 8.5,
+      "maximum_dressing_radius_metres": 7.45,
+      "measured_dressing_radius_metres": 7.433,
+      "terrain_slab_included": false,
+      "grounded": true
+    },
+    "contact_audit": {
+      "bounds_min": [
+        -5.979673,
+        -4.415086,
+        0.0
+      ],
+      "bounds_max": [
+        5.979672,
+        4.415086,
+        4.611
+      ],
+      "size": [
+        11.959345,
+        8.830172,
+        4.611
+      ]
+    }
+  },
+  "rendered_views": [
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_iso.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_front.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_back.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_left.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_right.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_top.png",
+    "C:\\Users\\aidan\\workspace\\yellowstone-park\\geyser-gardens\\Captures\\GeneratedArt\\YellowstoneTileKit\\BlenderProduction\\Tile_ScreenedTrailhead\\Tile_ScreenedTrailhead_bottom.png"
+  ],
+  "validation": {
+    "grounded": true,
+    "flat_shaded": true,
+    "single_user_meshes": true,
+    "collection": "GG_Tile_ScreenedTrailhead"
+  }
+}
